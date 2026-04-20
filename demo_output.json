@@ -1,0 +1,90 @@
+{
+  "task_id": "task_json_demo",
+  "background_url": "/Users/jan/Desktop/model_placement/input_model/desk.glb",
+  "placements": [
+    {
+      "object_id": "obj_001",
+      "model_url": "/Users/jan/Desktop/model_placement/input_model/laptop.glb",
+      "position": [
+        -22.564,
+        48.0,
+        7.795
+      ],
+      "rotation": [
+        160.018,
+        0.023,
+        -179.937
+      ],
+      "scale": 0.284,
+      "move_range_cm": {
+        "x_min": -29.01,
+        "x_max": -11.597,
+        "y_min": 48.0,
+        "y_max": 50.0
+      }
+    },
+    {
+      "object_id": "obj_002",
+      "model_url": "/Users/jan/Desktop/model_placement/input_model/monitor.glb",
+      "position": [
+        3.407,
+        64.77,
+        -12.154
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": 0.465,
+      "move_range_cm": {
+        "x_min": -11.947,
+        "x_max": 18.761,
+        "y_min": 64.77,
+        "y_max": 70.022
+      }
+    },
+    {
+      "object_id": "obj_003",
+      "model_url": "/Users/jan/Desktop/model_placement/input_model/keyboard.glb",
+      "position": [
+        23.753,
+        48.786,
+        10.649
+      ],
+      "rotation": [
+        144.227,
+        0.001,
+        -179.999
+      ],
+      "scale": 0.369,
+      "move_range_cm": {
+        "x_min": 9.264,
+        "x_max": 23.753,
+        "y_min": 48.786,
+        "y_max": 50.786
+      }
+    },
+    {
+      "object_id": "obj_004",
+      "model_url": "/Users/jan/Desktop/model_placement/input_model/book.glb",
+      "position": [
+        -33.602,
+        48.426,
+        -11.833
+      ],
+      "rotation": [
+        -180.0,
+        -0.0,
+        0.309
+      ],
+      "scale": 0.218,
+      "move_range_cm": {
+        "x_min": -33.602,
+        "x_max": -25.849,
+        "y_min": 48.426,
+        "y_max": 50.426
+      }
+    }
+  ]
+}

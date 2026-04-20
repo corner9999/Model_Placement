@@ -1,0 +1,28 @@
+{
+  "task_id": "task_json_demo",
+  "style_tags": ["minimal", "clean", "balanced"],
+  "budget_tier": "medium",
+  "background_model_url": "input_model/desk.glb",
+  "models": [
+    {
+      "object_id": "obj_001",
+      "label": "laptop",
+      "model_url": "input_model/laptop.glb"
+    },
+    {
+      "object_id": "obj_002",
+      "label": "monitor",
+      "model_url": "input_model/monitor.glb"
+    },
+    {
+      "object_id": "obj_003",
+      "label": "keyboard",
+      "model_url": "input_model/keyboard.glb"
+    },
+    {
+      "object_id": "obj_004",
+      "label": "book",
+      "model_url": "input_model/book.glb"
+    }
+  ]
+}
